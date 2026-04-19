@@ -34,3 +34,9 @@ Total Loss = CrossEntropyLoss + λ × SparsityLoss
 * The model maintains reasonable accuracy even at high sparsity, indicating redundancy
 * Gate values cluster near zero, demonstrating effective pruning
 * The relationship between λ and sparsity is not strictly linear due to optimization dynamics
+
+## Observations
+
+- The network maintains ~50% accuracy even after pruning over 80% of weights, indicating significant redundancy in fully connected layers.
+- Pruning happens smoothly during training without requiring a separate pruning step.
+- The gate distribution shows a strong concentration near zero, confirming effective sparsification.
